@@ -1,0 +1,91 @@
+{
+  "timestamp_utc": "2026-12-30T17:48:14.217736+00:00",
+  "python": "3.13.14",
+  "os": "Windows 11",
+  "logical_cpus": 20,
+  "engine": "llama.cpp b13837",
+  "model": "SmolLM2-135M-Instruct Q4_K_M",
+  "model_sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+  "device": "CPU only",
+  "server_threads": 8,
+  "server_slots": 4,
+  "server_context": 4096,
+  "output_tokens": 40,
+  "prompt_seed": 42,
+  "workload_sha256": "b58aa29bfa04de3409da723e3103785d6fc434b4ac108ddaedea3de8e078a4af",
+  "prompt_cache_requested": false,
+  "scenarios": [
+    {
+      "concurrency": 1,
+      "attempts": 24,
+      "failures": [],
+      "resources": {
+        "sample_count": 32,
+        "mean_process_cpu_percent": 787.21875,
+        "peak_observed_rss_mib": 272.765625,
+        "sampling_error": null
+      },
+      "metrics": {
+        "requests": 24,
+        "elapsed_s": 8.353119699999297,
+        "requests_per_s": 2.873178029521356,
+        "aggregate_output_tokens_per_s": 114.92712118085423,
+        "ttft_ms_p50": 50.79399999885936,
+        "ttft_ms_p95": 74.59000000017113,
+        "ttft_ms_p99": 99.7068999986368,
+        "latency_ms_p50": 341.2072999999509,
+        "latency_ms_p95": 395.37449999988894,
+        "latency_ms_p99": 408.1088000002637,
+        "median_engine_decode_tps": 133.69431076409842
+      }
+    },
+    {
+      "concurrency": 2,
+      "attempts": 24,
+      "failures": [],
+      "resources": {
+        "sample_count": 27,
+        "mean_process_cpu_percent": 794.7925925925925,
+        "peak_observed_rss_mib": 277.5546875,
+        "sampling_error": null
+      },
+      "metrics": {
+        "requests": 24,
+        "elapsed_s": 7.14381130000038,
+        "requests_per_s": 3.35955122442816,
+        "aggregate_output_tokens_per_s": 134.3820489771264,
+        "ttft_ms_p50": 90.2092000014818,
+        "ttft_ms_p95": 151.53950000058103,
+        "ttft_ms_p99": 152.45209999920917,
+        "latency_ms_p50": 574.2816000001767,
+        "latency_ms_p95": 777.3978999994142,
+        "latency_ms_p99": 785.1212000005034,
+        "median_engine_decode_tps": 81.57911222283838
+      }
+    },
+    {
+      "concurrency": 4,
+      "attempts": 24,
+      "failures": [],
+      "resources": {
+        "sample_count": 19,
+        "mean_process_cpu_percent": 799.7789473684211,
+        "peak_observed_rss_mib": 278.4140625,
+        "sampling_error": null
+      },
+      "metrics": {
+        "requests": 24,
+        "elapsed_s": 4.899894000000131,
+        "requests_per_s": 4.898065141817223,
+        "aggregate_output_tokens_per_s": 195.9226056726889,
+        "ttft_ms_p50": 161.814900000536,
+        "ttft_ms_p95": 200.34370000030322,
+        "ttft_ms_p99": 208.91499999925145,
+        "latency_ms_p50": 796.6762000014569,
+        "latency_ms_p95": 875.1102999995055,
+        "latency_ms_p99": 875.2418000003672,
+        "median_engine_decode_tps": 61.51240170490544
+      }
+    }
+  ]
+}
